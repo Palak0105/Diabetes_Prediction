@@ -10,7 +10,7 @@ from sklearn.metrics import accuracy_score
 diabetes_dataset = pd.read_csv("diabetes.csv")
 
 # Separating data and labels
-X = diabetes_dataset.drop(columns="Outcome", axis=1)
+X = diabetes_dataset.drop(columns="Outcome")
 Y = diabetes_dataset["Outcome"]
 
 # Data Standardization
